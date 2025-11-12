@@ -1,0 +1,13 @@
+{
+  "name": "remna-monorepo",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": [
+    "packages/*"
+  ],
+  "dependencies": {
+    "nativewind": "^4.2.1",
+    "react-native-svg": "^15.14.0",
+    "tailwindcss": "^4.1.17"
+  }
+}
